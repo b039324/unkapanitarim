@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <defs>
+    <linearGradient id="balGrad" x1="8" y1="3" x2="40" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3bd3c"/>
+      <stop offset="52%" stop-color="#e9a81f"/>
+      <stop offset="100%" stop-color="#cf8b0c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Yuvarlatılmış köşeli altıgen petek-mühür -->
+  <path d="M21.4 3.5 Q24 2 26.6 3.5 L40.4 11.5 Q43 13 43 16 L43 32 Q43 35 40.4 36.5 L26.6 44.5 Q24 46 21.4 44.5 L7.6 36.5 Q5 35 5 32 L5 16 Q5 13 7.6 11.5 Z" fill="url(#balGrad)"/>
+
+  <!-- İç ince güven mührü çerçevesi -->
+  <path d="M24 5.8 L39.8 14.9 L39.8 33.1 L24 42.2 L8.2 33.1 L8.2 14.9 Z" fill="none" stroke="#14231a" stroke-width="1.2" stroke-linejoin="round" opacity="0.32"/>
+
+  <!-- Merkez başak ve kucaklayıcı U yapraklar -->
+  <path d="M24 36.8 V15.5" stroke="#14231a" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Tepe başak tanesi -->
+  <path d="M24 9.5 C26.6 12.2 26.8 15.6 24 18.2 C21.2 15.6 21.4 12.2 24 9.5 Z" fill="#14231a"/>
+
+  <!-- Üst simetrik başak taneleri -->
+  <path d="M22.8 20.6 C18.2 19.8 15.6 16.8 15.5 13.4 C19.1 13.6 21.8 16.5 22.8 20.6 Z" fill="#14231a"/>
+  <path d="M25.2 20.6 C29.8 19.8 32.4 16.8 32.5 13.4 C28.9 13.6 26.2 16.5 25.2 20.6 Z" fill="#14231a"/>
+
+  <!-- Orta simetrik başak taneleri -->
+  <path d="M22.8 26.8 C17.8 26.0 15.0 22.8 14.9 19.2 C18.8 19.4 21.8 22.5 22.8 26.8 Z" fill="#14231a"/>
+  <path d="M25.2 26.8 C30.2 26.0 33.0 22.8 33.1 19.2 C29.2 19.4 26.2 22.5 25.2 26.8 Z" fill="#14231a"/>
+
+  <!-- Alt U kavisli kucaklayıcı yaprak çifti -->
+  <path d="M23.2 35.4 C16.6 34.6 12.4 30.6 11.4 25.2 C15.8 26.0 20.4 29.4 23.2 35.4 Z" fill="#14231a"/>
+  <path d="M24.8 35.4 C31.4 34.6 35.6 30.6 36.6 25.2 C32.2 26.0 27.6 29.4 24.8 35.4 Z" fill="#14231a"/>
+
+  <!-- Alt toprak / ufuk yayı -->
+  <path d="M17.5 37.8 Q24 39.8 30.5 37.8" fill="none" stroke="#14231a" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
