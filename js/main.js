@@ -325,7 +325,7 @@
       ].join("\n");
 
       var mailtoHref =
-        "mailto:info@unkapanitarim.com.tr?subject=" +
+        "mailto:unkapanitarim@outlook.com?subject=" +
         encodeURIComponent(konu) +
         "&body=" +
         encodeURIComponent(govde);
