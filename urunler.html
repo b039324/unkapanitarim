@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürünler — Unkapanı Tarım</title>
+  <meta name="description" content="Unkapanı Tarım ürün kataloğu: tarım, hayvancılık, arıcılık ve evcil hayvan ürünleri. Tohum, gübre, zirai ilaç, yem katkıları, ahır ekipmanı, kovan ve kedi-köpek mamaları.">
+  <meta name="theme-color" content="#14231a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+
+  <a class="skip-link" href="#ana-icerik">İçeriğe geç</a>
+
+  <header class="site-header site-header--solid" id="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Unkapanı Tarım ana sayfa">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 29V9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <g fill="currentColor">
+              <ellipse cx="11.2" cy="24" rx="3" ry="6" transform="rotate(-36 11.2 24)"/>
+              <ellipse cx="20.8" cy="24" rx="3" ry="6" transform="rotate(36 20.8 24)"/>
+              <ellipse cx="11.2" cy="17" rx="3" ry="6" transform="rotate(-36 11.2 17)"/>
+              <ellipse cx="20.8" cy="17" rx="3" ry="6" transform="rotate(36 20.8 17)"/>
+              <ellipse cx="16" cy="9.5" rx="3.3" ry="6.4"/>
+            </g>
+          </svg>
+        </span>
+        <span class="logo__yazi">
+          <span class="logo__isim">Unkapanı</span>
+          <span class="logo__alt">Tarım</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="ana-nav" aria-label="Ana menü">
+        <a class="nav__link" href="index.html">Ana Sayfa</a>
+        <a class="nav__link" href="urunler.html" aria-current="page">Ürünler</a>
+        <a class="nav__link" href="hakkimizda.html">Hakkımızda</a>
+        <a class="nav__link" href="kariyer.html">Bizimle Çalışın</a>
+        <a class="nav__link" href="iletisim.html">İletişim</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="ana-nav" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="ana-icerik">
+
+    <section class="ic-hero ic-hero--foto">
+      <div class="ic-hero__bg" aria-hidden="true">
+        <img src="assets/img/urunler/tarim-sera.jpg" alt="" width="1600" height="900">
+      </div>
+      <div class="container ic-hero__inner">
+        <h1>Ürünler</h1>
+        <p>Tarım, hayvancılık, arıcılık ve evcil hayvan alanlarındaki ürün gruplarımızı inceleyin. Aradığınız ürünü bulamazsanız bize sorun; geniş tedarik ağımızdan sizin için temin edelim.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="container">
+        <div class="filtreler" role="group" aria-label="Ürün kategorileri">
+          <button class="filtre" type="button" data-filtre="tumu" aria-pressed="true">Tümü <span class="filtre__sayi"></span></button>
+          <button class="filtre" type="button" data-filtre="tarim" aria-pressed="false">Tarım <span class="filtre__sayi"></span></button>
+          <button class="filtre" type="button" data-filtre="hayvancilik" aria-pressed="false">Hayvancılık <span class="filtre__sayi"></span></button>
+          <button class="filtre" type="button" data-filtre="aricilik" aria-pressed="false">Arıcılık <span class="filtre__sayi"></span></button>
+          <button class="filtre" type="button" data-filtre="evcil" aria-pressed="false">Evcil Hayvan <span class="filtre__sayi"></span></button>
+        </div>
+
+        <div class="urun-grid" id="urun-grid">
+
+          <!-- Tarım -->
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/el-fide.jpg" alt="Eldivenli ellerde verimli toprak ve taze fide" width="640" height="400">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Sertifikalı Tohum ve Fide</h3>
+              <p>Sebze, tarla ve yem bitkisi tohumlarında sertifikalı çeşitler; bölgenize uygun fide yetiştirme malzemeleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-gubre.jpg" alt="Çuvallarda granül mineral ve organik gübre çeşitleri" width="640" height="400">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Gübre Çeşitleri</h3>
+              <p>Organik, kompoze ve üre gübreler; toprak yapınıza göre doğru gübre seçimi için destek.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/traktor-ilaclama.jpg" alt="Tarlada bitki koruma ilaçlaması yapan traktör" width="640" height="400">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Zirai İlaç ve Bitki Koruma</h3>
+              <p>Mantar, böcek ve yabancı otlara karşı ruhsatlı ürünler; doğru dozaj ve uygulama yönlendirmesiyle.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-viyol.jpg" alt="Torf dolu fide viyolleri ve yeni filizlenen sebze fideleri" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Fide ve Sebze Üretim Malzemeleri</h3>
+              <p>Viyol, fide tepsisi, harç ve torf karışımlarıyla sağlıklı fide yetiştirme.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/sulama-fide.jpg" alt="Bahçede fidelerin bakımını yapan üretici" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Bahçe Bakım Ürünleri</h3>
+              <p>Budama macunu, aşı bıçağı, bahçe eldiveni ve sezonluk bakım malzemeleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-capa-makinesi.jpg" alt="Bahçe tarlasında toprağı işleyen benzinli çapa makinesi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Çapa Makineleri</h3>
+              <p>Farklı arazi yapılarına uygun güçlü benzinli ve dizel çapa makineleri; yedek bıçak ve ekipman seçenekleriyle.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-sirt-ilaclama.jpg" alt="Bağ ve sebze sıraları kenarında sırt ilaçlama pompası" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Sırt İlaçlama Pompaları</h3>
+              <p>Bağ, bahçe ve sera uygulamaları için ergonomik manuel, akülü ve motorlu sırt ilaçlama pompaları.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-motorlu-tirpan.jpg" alt="Yan tip ve sırt tip motorlu tırpan çeşitleri" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Motorlu Tırpan Çeşitleri (Yan / Sırt)</h3>
+              <p>Yabani ot, çayır ve engebeli arazi temizliği için yan tip ve sırt tip motorlu tırpan çeşitleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-toprak-burgu.jpg" alt="Fidan dikim çukuru yanında benzinli toprak burgu makinesi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Toprak Burgu Makineleri</h3>
+              <p>Fidan dikimi ve çit direği kurulumu için farklı burgu çaplarına uygun güçlü toprak burgu makineleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-cim-bicme.jpg" alt="Yeşil çim bahçede modern çim biçme makinesi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Çim Biçme Makineleri</h3>
+              <p>Bahçe, park ve geniş yeşil alanlar için itmeli ve şanzımanlı çim biçme makineleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-dal-budama-makasi.jpg?v=2" alt="Meyve bahçesinde ahşap tezgâhta akülü dal budama makasları" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Akülü Dal Budama Makasları</h3>
+              <p>Meyve ağaçları ve bağ bakımı için yüksek kesim gücü ve uzun pil ömrü sunan akülü dal budama makasları.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-budama-testeresi.jpg?v=2" alt="Ahşap tezgâhta kompakt akülü budama testereleri" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Akülü Budama Testereleri</h3>
+              <p>Kalın dal budama ve sezonluk bahçe bakımı için güçlü motorlu, pratik akülü budama testereleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="tarim">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/tarim-benzinli-ilaclama.jpg?v=2" alt="Sarı depolu, mavi şasi ve hortum makaralı benzinli ilaçlama makinesi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--tarim">Tarım</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Benzinli İlaçlama Makineleri</h3>
+              <p>45, 60, 80, 100, 200, 300, 380 ve 400 lt depo seçenekleriyle yüksek basınçlı benzinli ilaçlama makineleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=tarim#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hayvancılık -->
+          <article class="urun" data-kategori="hayvancilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/hayvancilik-yem.jpg" alt="Çuvallarda pelet kesif yem, kırılmış mısır ve arpa" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--hayvancilik">Hayvancılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Kesif ve Karma Yem</h3>
+              <p>Büyükbaş, küçükbaş ve kanatlılar için kesif yem, maden ve vitamin katkıları.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=hayvancilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="hayvancilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/hayvancilik-vitamin.jpg" alt="Mineral yalama taşları ve vitamin takviye granülleri" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--hayvancilik">Hayvancılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Vitamin ve Mineral Katkıları</h3>
+              <p>Sürünüzün verim ve bağışıklığını destekleyen düzenli kullanıma uygun takviyeler.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=hayvancilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="hayvancilik">
+            <div class="urun__medya">
+              <img src="assets/img/ahir-inekler.jpg" alt="Ahırda yemlenen sağmal büyükbaş hayvanlar" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--hayvancilik">Hayvancılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Ahır ve Ağıl Ekipmanları</h3>
+              <p>Yemlik, suluk, bölme kafesi, çit ve sabitleme malzemeleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=hayvancilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="hayvancilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/hayvancilik-sagim.jpg" alt="Paslanmaz çelik süt güğümleri ve sağım başlıkları" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--hayvancilik">Hayvancılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Sağım ve Süt Ekipmanları</h3>
+              <p>Sağım kovaları, meme başlıkları, süt güğümü ve temizlik ekipmanı.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=hayvancilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="hayvancilik">
+            <div class="urun__medya">
+              <img src="assets/img/kategori-hayvancilik.gif" alt="Ağılda küçükbaş hayvanları kontrol eden veteriner" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--hayvancilik">Hayvancılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Veteriner Sağlık Ürünleri</h3>
+              <p>Enjektör, dezenfektan, yara bakım ve ilk yardım ürünleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=hayvancilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="hayvancilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/hayvancilik-yem.jpg" alt="Kanatlı ve çiftlik hayvanları için tahıl ve pelet yem" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--hayvancilik">Hayvancılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Kümes ve Kanatlı Malzemeleri</h3>
+              <p>Kanatlı yemlikleri, sulukları, folluk ve kuluçka ekipmanları.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=hayvancilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Arıcılık -->
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/aricilar-kovan.jpg" alt="Sıralı ahşap arı kovanları ve arıcılar" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Kovan ve Kovan Parçaları</h3>
+              <p>Langstroth kovan, kat, çerçeve, temel petek ve kovan bakım parçaları.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/kategori-aricilik.webp" alt="Maskeli kıyafet ve eldivenle kovan kontrolü yapan arıcı" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Arıcı Koruyucu Ekipmanları</h3>
+              <p>Arıcı elbisesi, eldiven, maske ve şapka; güvenli çalışma için.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/aricilik-bal-suzme.jpg" alt="Paslanmaz bal süzme makinesinden süzülen doğal bal" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Bal Süzme ve Dinlendirme</h3>
+              <p>Bal süzme makinesi, dinlendirme kazanı, süzgeç ve bal kavanozu çözümleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/aricilik-besleme.jpg" alt="Arı besleme keki, üst şurupluk ve doğal polen" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Arı Yemi ve Besleme Ürünleri</h3>
+              <p>Şurup, kek, polen yemi ve besleme yemlikleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/ari-petek.jpg" alt="Bal peteği üzerinde çalışan arılar" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Petek ve Mum Ürünleri</h3>
+              <p>Ham mum, petek kalıbı ve petek temizleme ekipmanı.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/aricilik-el-aletleri.jpg" alt="Arıcı körüğü, el demiri, sır tarağı ve arıcı fırçası" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Arıcılık El Aletleri</h3>
+              <p>Körük, mahmuz, spatula, çerçeve mandalı ve kontrol aletleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/aricilik-ana-ari.jpg" alt="Petek üzerinde ana arı ve işçi arılar" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Ana Arı ve Kafes Malzemeleri</h3>
+              <p>Ana arı kafesi, çiftleştirme kutusu ve ana arı nakil malzemeleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="aricilik">
+            <div class="urun__medya">
+              <img src="assets/img/aricilar-kovan.jpg" alt="Merada düzenli sıralanmış arı kovanları" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--aricilik">Arıcılık</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Kovan Taşıma ve Koruma</h3>
+              <p>Kovan kayışı, taşıma kancası, kışlık koruma örtüsü ve kovan bakım ürünleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=aricilik#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Evcil Hayvan -->
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/evcil-yavru-kedi.jpg" alt="Seramik kaptan kuru mama yiyen yavru sarman kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Yavru Kedi Kuru Maması</h3>
+              <p>Yavru kedilerin büyüme dönemine uygun, 15 kg'lık torbalarda kuru mama çeşitleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/evcil-yetiskin-kedi.jpg" alt="Kuru mama kabının yanında yetişkin tekir kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Yetişkin Kedi Kuru Maması</h3>
+              <p>Yetişkin kediler için günlük beslenmeye uygun, 15 kg torbalarda kuru mama seçenekleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/evcil-kisir-kedi.jpg" alt="Ölçülü mama kabının yanında gri yetişkin kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Kısırlaştırılmış Kedi Maması</h3>
+              <p>Kilo kontrolünü destekleyen, kısırlaştırılmış kedilere özel formüllü kuru mamalar.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/evcil-yavru-kedi-kopek.jpg" alt="Sevimli yavru köpek ve yavru kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Yavru Köpek Kuru Maması</h3>
+              <p>Yavru köpeklerin sağlıklı gelişimi için özel formüllü, 15 kg torbalarda kuru mama çeşitleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/evcil-yetiskin-kopek.jpg" alt="Sağlıklı yetişkin Golden Retriever köpek ve kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Yetişkin Köpek Kuru Maması</h3>
+              <p>Yetişkin köpekler için yaşa ve ırka uygun, 15 kg torbalarda kuru mama seçenekleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/urunler/evcil-tahilsiz-mama.jpg" alt="Birlikte dinlenen sağlıklı köpek ve yavru kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>Tahılsız ve Hassas Sindirim Mamaları</h3>
+              <p>Hassas sindirime sahip kedi ve köpekler için tahılsız mama seçenekleri.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/evcil-kedi-kopek-oyun.webp" alt="Çimende oynayan sağlıklı köpek ve kedi" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>15 kg Toptan Mama Alımı</h3>
+              <p>Tüm kedi ve köpek mamalarımızda 15 kg standart torbalar; toplu alımlarda avantajlı fiyatlar.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="urun" data-kategori="evcil">
+            <div class="urun__medya">
+              <img src="assets/img/evcil-yavru-kedi-kopek.jpg" alt="Farklı markalara uygun kedi ve köpek maması çeşitleri" width="640" height="400" loading="lazy">
+              <span class="etiket etiket--evcil">Evcil Hayvan</span>
+            </div>
+            <div class="urun__govde">
+              <h3>10 Marka Mama Seçeneği</h3>
+              <p>10 farklı markanın kedi ve köpek mamaları stoklarımızda; evcil hayvanınıza ve bütçenize uygun olanı birlikte seçiyoruz.</p>
+              <div class="urun__alt">
+                <span>Bilgi ve fiyat için ulaşın</span>
+                <a class="urun__link" href="iletisim.html?konu=evcil#form">İletişim</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="urun-sonuc" id="urun-sonuc" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="cta-bant">
+      <div class="container cta-bant__inner">
+        <div>
+          <h2>Aradığınız ürünü listede bulamadınız mı?</h2>
+          <p>Kataloğumuzda görünmeyen bir ürünü bile sizin için tedarik edebiliriz. İhtiyacınızı bize iletin, en kısa sürede dönüş yapalım.</p>
+        </div>
+        <div class="cta-bant__actions">
+          <a class="btn btn--pine" href="iletisim.html#form">İletişim</a>
+          <a class="btn btn--cizgi" href="tel:+903624313232">+90 362 431 32 32</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-marka">
+          <a class="logo" href="index.html" aria-label="Unkapanı Tarım ana sayfa">
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 29V9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+                <g fill="currentColor">
+                  <ellipse cx="11.2" cy="24" rx="3" ry="6" transform="rotate(-36 11.2 24)"/>
+                  <ellipse cx="20.8" cy="24" rx="3" ry="6" transform="rotate(36 20.8 24)"/>
+                  <ellipse cx="11.2" cy="17" rx="3" ry="6" transform="rotate(-36 11.2 17)"/>
+                  <ellipse cx="20.8" cy="17" rx="3" ry="6" transform="rotate(36 20.8 17)"/>
+                  <ellipse cx="16" cy="9.5" rx="3.3" ry="6.4"/>
+                </g>
+              </svg>
+            </span>
+            <span class="logo__yazi">
+              <span class="logo__isim">Unkapanı</span>
+              <span class="logo__alt">Tarım</span>
+            </span>
+          </a>
+          <p>Tarım, hayvancılık, arıcılık ve evcil hayvan ürünlerinde güvenilir tedarikçiniz. Doğru ürün, dürüst fiyat, zamanında teslim.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Sayfalar</h3>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="urunler.html">Ürünler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="kariyer.html">Bizimle Çalışın</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Kategoriler</h3>
+          <ul>
+            <li><a href="urunler.html#tarim">Tarım ürünleri</a></li>
+            <li><a href="urunler.html#hayvancilik">Hayvancılık ürünleri</a></li>
+            <li><a href="urunler.html#aricilik">Arıcılık ürünleri</a></li>
+            <li><a href="urunler.html#evcil">Evcil hayvan mamaları</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>İletişim</h3>
+          <!-- E-posta adresi yer tutucudur: gerçek adresinizle değiştirin -->
+          <address>
+            Saitbey Mah., Köroğlu Sok. No:4<br>İlkadım / Samsun<br>
+            <a href="tel:+903624313232">+90 362 431 32 32</a><br>
+            <a href="mailto:info@unkapanitarim.com.tr">info@unkapanitarim.com.tr</a><br>
+            Hafta içi 08.30 – 18.30 &nbsp;·&nbsp; Cumartesi 09.00 – 16.00
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-alt">
+        <span>© <span data-yil></span> Unkapanı Tarım. Tüm hakları saklıdır.</span>
+        <span>Tarım · Hayvancılık · Arıcılık · Evcil Hayvan</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
